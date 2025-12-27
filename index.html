@@ -7,7 +7,12 @@
     <script src="//unpkg.com/alpinejs" defer></script>
   </head>
   <body>
-    <h1 x-data="{ message: 'I ❤️ Alpine' }" x-text="message"></h1>
+    <div x-data="{ message: 'I ❤️ Alpine', version: 'v3.12.0' }">
+      <p>
+        hello <span x-text="message"></span> version is
+        <span x-text="version"></span>
+      </p>
+    </div>
     <!-- <div x-data="{ open: false }">
       <button @click="open = !open">Show</button>
 
